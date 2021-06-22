@@ -6,15 +6,15 @@
 
 ### A - No, all you do is click and never stop.
 
-## Q - Are there any secrets or easter eggs.******
+## Q - Are there any secrets or easter eggs.
 
-### A - No, the **ONLY** feature is the clicker.******
+### A - No, the **ONLY** feature is the clicker.
 
-## Q - How do I reset my score******
+## Q - How do I reset my score?
 
-### A - On chrome you need to clear your "Cookies and other site data" and clear that.******
+### A - On chrome you need to clear your "Cookies and other site data" and clear that.w
 
-# Notable contributers
+# Notable contributors
 
 ## **matt-dude** Head doofus
 ## **Jett59** Head Programmer
